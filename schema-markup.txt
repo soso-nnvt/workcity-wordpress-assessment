@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workcityafrica.com/#organization",
+      "name": "Workcity Africa",
+      "url": "https://workcityafrica.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workcityafrica.com/wp-content/uploads/2025/11/workcity-logo-main.png",
+        "caption": "Workcity Africa Logo"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/workcity-africa",
+        "https://twitter.com/workcityafrica",
+        "https://www.instagram.com/workcityafrica"
+      ],
+      "founder": {
+        "@type": "Person",
+        "@id": "https://workcityafrica.com/#founder",
+        "name": "Workcity Founder",
+        "jobTitle": "CEO"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+234-800-WORKCITY",
+        "contactType": "customer support"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://workcityafrica.com/#website",
+      "url": "https://workcityafrica.com/",
+      "name": "Workcity - The Ambition Hub",
+      "publisher": {
+        "@id": "https://workcityafrica.com/#organization"
+      }
+    }
+  ]
+}
